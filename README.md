@@ -8,13 +8,22 @@ The files are too large for a normal Git commit (`webui-backend.py` is over GitH
 
 - [webui-frontend.html](https://github.com/muhammadhussnainhub/open-webui-v9/releases/download/v9/webui-frontend.html)
 - [webui-backend.py](https://github.com/muhammadhussnainhub/open-webui-v9/releases/download/v9/webui-backend.py)
+- [run.bat](https://github.com/muhammadhussnainhub/open-webui-v9/releases/download/v9/run.bat) (Windows)
 
-## Run
+## Windows
 
-Put both files in the same folder. You need Python 3.11 or 3.12 (or `uv`).
+`python3.11` is not a Windows command. Install **Python 3.12** from https://www.python.org/downloads/ and check **Add python.exe to PATH**. Do not use Python 3.13 or newer.
+
+Put `webui-frontend.html`, `webui-backend.py`, and `run.bat` in the same folder. Then either double-click `run.bat`, or in Command Prompt:
+
+```bat
+py -3.12 webui-backend.py
+```
+
+## macOS / Linux
 
 ```bash
-python3.11 webui-backend.py
+python3.12 webui-backend.py
 ```
 
 Then open http://127.0.0.1:8080/
